@@ -2,6 +2,7 @@
 
 > **Unified CDP & Marketing Workspace** for Phu Hung Securities  
 > RudderStack + Mautic + Custom BFF + UI
+> Demo UI: https://phs-cdp.web.app
 
 ---
 
