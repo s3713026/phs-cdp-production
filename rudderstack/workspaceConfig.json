@@ -1,0 +1,153 @@
+{
+  "workspaceId": "phs-workspace",
+  "sources": [
+    {
+      "ID": "src-mwd0djfl-rfq9",
+      "Name": "Web test PHS",
+      "WriteKey": "phs_Javascript_mwd0djfl",
+      "Enabled": true,
+      "SourceDefinition": {
+        "Name": "Javascript"
+      },
+      "Config": {},
+      "Destinations": [
+        {
+          "ID": "dest-mwcyss02-q50k",
+          "Name": "PHS CDP Webhook",
+          "DestinationDefinition": {
+            "Name": "WEBHOOK",
+            "DisplayName": "Webhook",
+            "Category": "webhook"
+          },
+          "Enabled": true,
+          "Config": {
+            "webhookUrl": "http://phs-cdp-bff:3001/api/webhook/rudderstack",
+            "webhookMethod": "POST",
+            "method": "POST"
+          },
+          "Transformations": [],
+          "IsProcessorEnabled": true
+        }
+      ]
+    },
+    {
+      "ID": "src-mwwbai1o-lg7z",
+      "Name": "Data from anywhere",
+      "WriteKey": "phs_webhook_mwwbai1obue9wg",
+      "Enabled": true,
+      "SourceDefinition": {
+        "Name": "webhook",
+        "Category": "webhook",
+        "Type": "webhook"
+      },
+      "Config": {},
+      "Destinations": [
+        {
+          "ID": "dest-mwcyss02-q50k",
+          "Name": "PHS CDP Webhook",
+          "DestinationDefinition": {
+            "Name": "WEBHOOK",
+            "DisplayName": "Webhook",
+            "Category": "webhook"
+          },
+          "Enabled": true,
+          "Config": {
+            "webhookUrl": "http://phs-cdp-bff:3001/api/webhook/rudderstack",
+            "webhookMethod": "POST",
+            "method": "POST"
+          },
+          "Transformations": [],
+          "IsProcessorEnabled": true
+        }
+      ],
+      "createdAt": "2026-11-25T16:02:08.220Z",
+      "updatedAt": "2026-11-25T16:02:08.220Z"
+    },
+    {
+      "ID": "src-mwx81tci-44kp",
+      "Name": "PHS Flutter test app",
+      "WriteKey": "phs_Flutter_mwx81tcijrub0u",
+      "Enabled": true,
+      "SourceDefinition": {
+        "Name": "Flutter",
+        "Category": "EventStream",
+        "Type": "EventStream"
+      },
+      "Config": {},
+      "Destinations": [
+        {
+          "ID": "dest-mwcyss02-q50k",
+          "Name": "PHS CDP Webhook",
+          "DestinationDefinition": {
+            "Name": "WEBHOOK",
+            "DisplayName": "Webhook",
+            "Category": "webhook"
+          },
+          "Enabled": true,
+          "Config": {
+            "webhookUrl": "http://phs-cdp-bff:3001/api/webhook/rudderstack",
+            "webhookMethod": "POST",
+            "method": "POST"
+          },
+          "Transformations": [],
+          "IsProcessorEnabled": true
+        }
+      ],
+      "createdAt": "2026-11-26T07:19:10.290Z",
+      "updatedAt": "2026-11-27T09:06:48.210Z"
+    }
+  ],
+  "connections": {
+    "src-mwd0djfl-rfq9_dest-mwcyss02-q50k": {
+      "sourceId": "src-mwd0djfl-rfq9",
+      "destinationId": "dest-mwcyss02-q50k",
+      "enabled": true,
+      "processorEnabled": true
+    },
+    "src-mwwbai1o-lg7z_dest-mwcyss02-q50k": {
+      "sourceId": "src-mwwbai1o-lg7z",
+      "destinationId": "dest-mwcyss02-q50k",
+      "enabled": true,
+      "processorEnabled": true
+    },
+    "src-mwx81tci-44kp_dest-mwcyss02-q50k": {
+      "sourceId": "src-mwx81tci-44kp",
+      "destinationId": "dest-mwcyss02-q50k",
+      "enabled": true,
+      "processorEnabled": true
+    }
+  },
+  "phs": {
+    "version": 2,
+    "updatedAt": "2026-11-27T09:06:48.212Z",
+    "destinations": [
+      {
+        "id": "dest-mwcyss02-q50k",
+        "name": "PHS CDP Webhook",
+        "destinationDefinitionId": "WEBHOOK",
+        "displayName": "Webhook",
+        "enabled": true,
+        "config": {
+          "webhookUrl": "http://phs-cdp-bff:3001/api/webhook/rudderstack",
+          "webhookMethod": "POST",
+          "method": "POST"
+        }
+      },
+      {
+        "id": "dest-mwvxv48i-czy0",
+        "name": "Webhook site",
+        "destinationDefinitionId": "WEBHOOK",
+        "enabled": true,
+        "config": {
+          "webhookUrl": "https://webhook.site/5366b6c5-a72a-46d5-9626-a7e5383bb6f1",
+          "method": "POST",
+          "headers": []
+        },
+        "createdAt": "2026-11-25T09:46:15.474Z",
+        "updatedAt": "2026-11-26T09:53:24.139Z"
+      }
+    ],
+    "transformations": [],
+    "destTransformations": []
+  }
+}
